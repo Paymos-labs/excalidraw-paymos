@@ -1,0 +1,350 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="800" viewBox="0 0 2400 800">
+<rect width="2400" height="800" fill="#FAF8F5"/>
+<g id="card-1">
+<rect x="18" y="18" width="776" height="373" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<g transform="translate(96.24, 88.73) scale(0.518)">
+<rect x="0" y="84" width="332" height="114" rx="10" fill="#FAF8F5" stroke="#0F172A" stroke-width="2"/>
+<rect x="432" y="84" width="332" height="114" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+<rect x="864" y="84" width="332" height="114" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+<rect x="0" y="288" width="332" height="114" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+<rect x="432" y="288" width="332" height="114" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+<rect x="864" y="288" width="332" height="114" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<polyline points="336,141 428,141" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="418.99,145.34 428,141 418.99,136.66" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="768,141 860,141" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="850.99,145.34 860,141 850.99,136.66" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1030,202 1030,284" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1025.66,274.99 1030,284 1034.34,274.99" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="860,345 768,345" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="777.01,340.66 768,345 777.01,349.34" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="428,345 336,345" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="345.01,340.66 336,345 345.01,349.34" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="166,284 166,202" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7,5"/>
+<polyline points="170.34,211.01 166,202 161.66,211.01" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="20.24" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Hosted Checkout Flow</text>
+<text x="0" y="45.96" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569">Single API host https://api.paymos.io for Production (pk_live_*) &amp; Sandbox (pk_test_*)</text>
+<text x="166" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">1. Merchant Backend</text>
+<text x="166" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Keys: pk_live_* / pk_test_*</text>
+<text x="166" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">HMAC-SHA256 request signing</text>
+<text x="598" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">2. Paymos Merchant API</text>
+<text x="598" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">POST api.paymos.io/v1/invoices</text>
+<text x="598" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Returns inv_* + payment_url</text>
+<text x="1030" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">3. Hosted Checkout</text>
+<text x="1030" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">checkout.paymos.io/invoice/{id}</text>
+<text x="1030" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Locks asset, network &amp; rate</text>
+<text x="166" y="331.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">6. Verify &amp; Fulfill Order</text>
+<text x="166" y="348.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Verify X-Webhook-Signature</text>
+<text x="166" y="366.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Deduplicate event_id -&gt; 200 OK</text>
+<text x="598" y="331.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">5. Signed Webhook Event</text>
+<text x="598" y="348.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Header: X-Webhook-Signature</text>
+<text x="598" y="366.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">invoice.paid / invoice.paid_over</text>
+<text x="1030" y="331.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">4. Customer On-Chain Payment</text>
+<text x="1030" y="348.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">4 stablecoins + gold-backed XAUT</text>
+<text x="1030" y="366.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">13 deposit networks (incl. NEAR/SUI)</text>
+<text x="382" y="126.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">create</text>
+<text x="814" y="126.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">redirect</text>
+<text x="1084" y="246.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">deposit addr</text>
+<text x="814" y="330.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">confirmed</text>
+<text x="382" y="330.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">signed POST</text>
+<text x="214" y="246.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">order paid</text>
+<text x="0" y="443.04" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Assets: 4 stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT · 13 mainnet deposit networks (incl. NEAR &amp; SUI) · 1.0% standard incoming fee.</text>
+</g>
+</g>
+<g id="card-2">
+<rect x="812" y="18" width="776" height="373" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<g transform="translate(890.24, 79.92) scale(0.518)">
+<rect x="0" y="84" width="340" height="98" rx="10" fill="#FAF8F5" stroke="#0F172A" stroke-width="2"/>
+<rect x="0" y="210" width="340" height="98" rx="10" fill="#FAF8F5" stroke="#0F172A" stroke-width="2"/>
+<rect x="0" y="336" width="340" height="98" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<rect x="432" y="84" width="308" height="152" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+<rect x="432" y="310" width="308" height="124" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+<rect x="832" y="84" width="364" height="152" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2" stroke-dasharray="7,5"/>
+<rect x="832" y="310" width="364" height="124" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+<polyline points="344,133 428,133" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="418.99,137.34 428,133 418.99,128.66" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="344,259 376,259 376,160 428,160" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="418.99,164.34 428,160 418.99,155.66" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="344,385 400,385 400,190 428,190" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="418.99,194.34 428,190 418.99,185.66" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="586,240 586,306" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="581.66,296.99 586,306 590.34,296.99" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="744,372 828,372" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="818.99,376.34 828,372 818.99,367.66" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="20.24" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">HMAC-SHA256 Request Signing Pipeline</text>
+<text x="0" y="45.96" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569">Authenticated calls to https://api.paymos.io/v1/* (Payment pk_* &amp; Payout rk_* keys)</text>
+<text x="170" y="119.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">1. Timestamp, Method &amp; Path</text>
+<text x="170" y="136.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">X-Request-Timestamp (unix sec)</text>
+<text x="170" y="154.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">UPPERCASE method + /v1/... path</text>
+<text x="170" y="245.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">2. Canonical Query (RFC 3986)</text>
+<text x="170" y="262.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Encode -&gt; sort keys &amp; values</text>
+<text x="170" y="280.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Leading ? if present, else &quot;&quot;</text>
+<text x="170" y="371.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">3. Body Hash (UTF-8 Bytes)</text>
+<text x="170" y="388.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Lowercase hex SHA-256(raw_body)</text>
+<text x="170" y="406.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Empty &quot;&quot; if no body (NOT e3b0c4)</text>
+<text x="586" y="120.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">4. Canonical String (LF)</text>
+<text x="586" y="137.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">{timestamp}</text>
+<text x="586" y="155.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">{UPPERCASE_METHOD}</text>
+<text x="586" y="172.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">{path}</text>
+<text x="586" y="190.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">{query}</text>
+<text x="586" y="207.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">{body_hash}</text>
+<text x="586" y="358.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">5. Compute Signature</text>
+<text x="586" y="375.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">HMAC-SHA256(api_secret, str)</text>
+<text x="586" y="393.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Base64-encode raw digest</text>
+<text x="1014" y="137.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Key Scope &amp; Clock Sync</text>
+<text x="1014" y="155.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">pk_* : invoices, channels, refunds</text>
+<text x="1014" y="172.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">rk_* : withdrawals &amp; balances</text>
+<text x="1014" y="190.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">GET /v1/time (public, no auth)</text>
+<text x="1014" y="349.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">6. Signed HTTP Headers</text>
+<text x="1014" y="367.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Authorization:</text>
+<text x="1014" y="384.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">HMAC-SHA256 {api_key}:{base64}</text>
+<text x="1014" y="402.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">X-Request-Timestamp: {unix}</text>
+<text x="632" y="276.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">LF-joined</text>
+<text x="786" y="357.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">base64</text>
+<text x="0" y="477.04" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Body-less GET and empty-body POST sign a trailing newline with empty body_hash &quot;&quot; — never sha256(&quot;&quot;) = e3b0c442...</text>
+</g>
+</g>
+<g id="card-3">
+<rect x="1606" y="18" width="776" height="373" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<g transform="translate(1639.17, 88.21) scale(0.518)">
+<rect x="0" y="84" width="284" height="114" rx="10" fill="#FAF8F5" stroke="#0F172A" stroke-width="2"/>
+<rect x="362" y="84" width="284" height="114" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<rect x="724" y="84" width="284" height="114" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+<rect x="1086" y="84" width="284" height="114" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+<rect x="0" y="286" width="284" height="118" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2" stroke-dasharray="7,5"/>
+<rect x="362" y="286" width="284" height="118" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<rect x="724" y="286" width="284" height="118" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<rect x="1086" y="286" width="284" height="118" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+<polyline points="288,141 358,141" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="348.99,145.34 358,141 348.99,136.66" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="650,141 720,141" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="710.99,145.34 720,141 710.99,136.66" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1012,141 1082,141" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1072.99,145.34 1082,141 1072.99,136.66" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="504,202 504,282" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="499.66,272.99 504,282 508.34,272.99" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="866,202 866,282" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="861.66,272.99 866,282 870.34,272.99" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1228,202 1228,282" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7,5"/>
+<polyline points="1223.66,272.99 1228,282 1232.34,272.99" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="20.24" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Webhook Verification &amp; Replay Defense</text>
+<text x="0" y="45.96" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569">Fail-closed verification for X-Webhook-Signature (t={unix},v1={64-lower-hex}[,v1=...])</text>
+<text x="142" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">1. Receive POST /webhook</text>
+<text x="142" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Capture exact UTF-8 bytes</text>
+<text x="142" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Read X-Webhook-Signature</text>
+<text x="504" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">2. Parse &amp; Replay Check</text>
+<text x="504" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Extract t &amp; all v1 digests</text>
+<text x="504" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Require |now - t| &lt;= 300s</text>
+<text x="866" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">3. Constant-Time HMAC</text>
+<text x="866" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Sign &quot;{t}.{raw_utf8_body}&quot;</text>
+<text x="866" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Match any v1 (rotation)</text>
+<text x="1228" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">4. Idempotent Store</text>
+<text x="1228" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Insert unique event_id</text>
+<text x="1228" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Return HTTP 200 OK</text>
+<text x="142" y="322.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Header Contract</text>
+<text x="142" y="340.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Verify X-Webhook-Signature only</text>
+<text x="142" y="357.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">(unsigned X-Webhook-Timestamp</text>
+<text x="142" y="375.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">&amp; X-Webhook-Id also sent)</text>
+<text x="504" y="331.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Reject HTTP 401 (Stale)</text>
+<text x="504" y="348.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Timestamp outside 300s</text>
+<text x="504" y="366.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">RFC 9457 ProblemDetails</text>
+<text x="866" y="331.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Reject HTTP 401 (Invalid)</text>
+<text x="866" y="348.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">No matching v1 signature</text>
+<text x="866" y="366.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">RFC 9457 ProblemDetails</text>
+<text x="1228" y="331.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Duplicate evt_* Delivery</text>
+<text x="1228" y="348.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Already processed in DB</text>
+<text x="1228" y="366.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Return 200 OK (no-op)</text>
+<text x="323" y="126.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">parse</text>
+<text x="685" y="126.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">&lt;=300s</text>
+<text x="1047" y="126.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">valid</text>
+<text x="560" y="245.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">stale / bad t</text>
+<text x="910" y="245.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">mismatch</text>
+<text x="1276" y="245.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">seen evt_*</text>
+<text x="0" y="445.04" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Verify raw UTF-8 bytes before JSON parsing and evaluate every v1 digest in constant time (timingSafeEqual) for zero-downtime secret rotation.</text>
+</g>
+</g>
+<g id="card-4">
+<rect x="18" y="409" width="776" height="373" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<g transform="translate(36.15, 448.65) scale(0.518)">
+<rect x="0" y="84" width="276" height="92" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<rect x="384" y="84" width="276" height="92" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<rect x="1152" y="84" width="276" height="92" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+<rect x="0" y="256" width="276" height="92" rx="10" fill="#FAF8F5" stroke="#0F172A" stroke-width="2"/>
+<rect x="384" y="256" width="276" height="92" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+<rect x="768" y="256" width="276" height="92" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<rect x="1152" y="256" width="276" height="92" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+<rect x="384" y="428" width="276" height="92" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<rect x="768" y="428" width="276" height="92" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<polyline points="138,252 138,180" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="142.34,189.01 138,180 133.66,189.01" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="232,252 232,218 332,218 332,130 380,130" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7,5"/>
+<polyline points="370.99,134.34 380,130 370.99,125.66" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="280,302 380,302" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="370.99,306.34 380,302 370.99,297.66" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="522,252 522,180" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="526.34,189.01 522,180 517.66,189.01" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="664,302 764,302" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="754.99,306.34 764,302 754.99,297.66" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="522,352 522,424" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="517.66,414.99 522,424 526.34,414.99" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="616,424 616,388 906,388 906,352" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="910.34,361.01 906,352 901.66,361.01" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="664,474 764,474" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="754.99,478.34 764,474 754.99,469.66" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="906,252 906,130 1148,130" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1138.99,134.34 1148,130 1138.99,125.66" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1048,302 1148,302" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1138.99,306.34 1148,302 1138.99,297.66" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="20.24" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Invoice State Machine (9 Canonical Statuses)</text>
+<text x="0" y="45.96" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569">4 active (non-terminal) statuses -&gt; 5 terminal statuses (is_final: true)</text>
+<text x="138" y="125.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">cancelled [final]</text>
+<text x="138" y="142.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">POST /v1/invoices/{id}/cancel</text>
+<text x="522" y="125.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">expired [final]</text>
+<text x="522" y="142.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Deadline elapsed (zero paid)</text>
+<text x="1290" y="125.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">paid [final]</text>
+<text x="1290" y="142.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Confirmed within tolerance</text>
+<text x="138" y="297.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">awaiting_client</text>
+<text x="138" y="314.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Created via POST /v1/invoices</text>
+<text x="522" y="297.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">awaiting_payment</text>
+<text x="522" y="314.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">confirm-payment · rate locked</text>
+<text x="906" y="297.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">confirming</text>
+<text x="906" y="314.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">On-chain tx · awaiting conf</text>
+<text x="1290" y="297.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">paid_over [final]</text>
+<text x="1290" y="314.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Confirmed &gt; expected amount</text>
+<text x="522" y="469.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">underpaid_waiting</text>
+<text x="522" y="486.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Partial tx · open for top-up</text>
+<text x="906" y="469.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">underpaid [final]</text>
+<text x="906" y="486.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Deadline elapsed (partial)</text>
+<text x="102" y="219.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">cancel</text>
+<text x="282" y="203.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">timeout</text>
+<text x="330" y="287.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">confirm</text>
+<text x="560" y="219.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">timeout</text>
+<text x="714" y="287.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">tx seen</text>
+<text x="484" y="391.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">partial</text>
+<text x="761" y="373.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">top-up tx</text>
+<text x="714" y="459.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">timeout</text>
+<text x="1026" y="115.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">confirmed</text>
+<text x="1098" y="287.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">&gt; expected</text>
+<text x="0" y="563.04" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Terminal status never mutates. Late off-invoice credits on expired/underpaid invoices emit additive invoice.paid_late (paid_late_at).</text>
+</g>
+</g>
+<g id="card-5">
+<rect x="812" y="409" width="776" height="373" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<g transform="translate(887.13, 479.73) scale(0.518)">
+<rect x="0" y="84" width="336" height="114" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+<rect x="436" y="84" width="336" height="114" rx="10" fill="#FAF8F5" stroke="#0F172A" stroke-width="2"/>
+<rect x="872" y="84" width="336" height="114" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<rect x="0" y="288" width="336" height="114" rx="10" fill="#FAF8F5" stroke="#0F172A" stroke-width="2"/>
+<rect x="436" y="288" width="336" height="114" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+<rect x="872" y="288" width="336" height="114" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<polyline points="340,141 432,141" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="422.99,145.34 432,141 422.99,136.66" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="776,141 868,141" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="858.99,145.34 868,141 858.99,136.66" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1040,202 1040,284" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1035.66,274.99 1040,284 1044.34,274.99" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="868,345 776,345" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="785.01,340.66 776,345 785.01,349.34" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="432,345 340,345" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="349.01,340.66 340,345 349.01,349.34" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="20.24" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Payment Channel Deposit Flow</text>
+<text x="0" y="45.96" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569">Permanent reusable customer deposit addresses (pc_*) across 11 Payment Channel networks</text>
+<text x="168" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">1. Create Payment Channel</text>
+<text x="168" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">POST /v1/payment-channels</text>
+<text x="168" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Idempotent external_id -&gt; pc_*</text>
+<text x="604" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">2. Reusable Deposit Address</text>
+<text x="604" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Permanent address per network</text>
+<text x="604" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">provisioning -&gt; active (or blocked)</text>
+<text x="1040" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">3. Multi-Network Deposit</text>
+<text x="1040" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">11 Payment Channel networks</text>
+<text x="1040" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">(EVM, Tron, TON, Solana)</text>
+<text x="168" y="331.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">6. Webhook + 24h Cursor Feed</text>
+<text x="168" y="348.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">payment_channel.deposit.confirmed</text>
+<text x="168" y="366.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">GET /v1/payment-channel-deposits</text>
+<text x="604" y="331.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">5. Custodial Double-Entry Ledger</text>
+<text x="604" y="348.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Unified balance per asset</text>
+<text x="604" y="366.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">1.0% incoming fee · survives reorgs</text>
+<text x="1040" y="331.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">4. Confirmations &amp; AML Check</text>
+<text x="1040" y="348.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Advisory: confirming / reorged</text>
+<text x="1040" y="366.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Credit only when is_final: true</text>
+<text x="386" y="126.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">pc_*</text>
+<text x="822" y="126.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">show addr</text>
+<text x="1088" y="246.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">pcd_* seen</text>
+<text x="822" y="330.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">confirmed</text>
+<text x="386" y="330.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">emit event</text>
+<text x="0" y="443.04" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Advisory confirming/reorged events may arrive out of order — credit users only on confirmed (is_final: true) and persist next_cursor.</text>
+</g>
+</g>
+<g id="card-6">
+<rect x="1606" y="409" width="776" height="373" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<g transform="translate(1671.8, 434.14) scale(0.518)">
+<rect x="0" y="84" width="336" height="114" rx="10" fill="#FAF8F5" stroke="#0F172A" stroke-width="2"/>
+<rect x="448" y="84" width="336" height="114" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+<rect x="896" y="84" width="348" height="114" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+<rect x="0" y="274" width="336" height="114" rx="10" fill="#F8FAFC" stroke="#475569" stroke-width="2" stroke-dasharray="7,5"/>
+<rect x="448" y="274" width="336" height="114" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<rect x="896" y="274" width="348" height="114" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+<rect x="0" y="464" width="336" height="114" rx="10" fill="#FAF8F5" stroke="#0F172A" stroke-width="2"/>
+<rect x="448" y="464" width="336" height="114" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+<rect x="896" y="464" width="348" height="114" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+<polyline points="340,141 444,141" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="434.99,145.34 444,141 434.99,136.66" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="788,141 892,141" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="882.99,145.34 892,141 882.99,136.66" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="340,521 444,521" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="434.99,525.34 444,521 434.99,516.66" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="788,521 892,521" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="882.99,525.34 892,521 882.99,516.66" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="616,202 616,270" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7,5"/>
+<polyline points="611.66,260.99 616,270 620.34,260.99" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="616,460 616,392" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7,5"/>
+<polyline points="620.34,401.01 616,392 611.66,401.01" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1070,202 1070,270" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7,5"/>
+<polyline points="1065.66,260.99 1070,270 1074.34,260.99" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1070,460 1070,392" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7,5"/>
+<polyline points="1074.34,401.01 1070,392 1065.66,401.01" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="20.24" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Withdrawal &amp; Refund Settlement Flow</text>
+<text x="0" y="45.96" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569">11 withdrawal networks (NEAR &amp; SUI deposit-only) · 0% Paymos withdrawal commission · RFC 9457 errors</text>
+<text x="168" y="118.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Merchant Balance (rk_*)</text>
+<text x="168" y="136.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">GET api.paymos.io/v1/balances</text>
+<text x="168" y="153.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Available balance per asset</text>
+<text x="168" y="171.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Payout key (rk_*) only</text>
+<text x="616" y="118.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Create Withdrawal (rk_*)</text>
+<text x="616" y="136.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">POST /v1/withdrawals</text>
+<text x="616" y="153.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Idempotent external_order_id</text>
+<text x="616" y="171.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">AML gate · optional whitelist</text>
+<text x="1070" y="127.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">11 Withdrawal Networks</text>
+<text x="1070" y="144.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">0% Paymos commission +</text>
+<text x="1070" y="162.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">disclosed subsidised net fee</text>
+<text x="168" y="308.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Key Separation (HTTP 403)</text>
+<text x="168" y="326.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">rk_* : /v1/balances &amp; /v1/withdrawals</text>
+<text x="168" y="343.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">pk_* : /v1/refunds &amp; /v1/invoices</text>
+<text x="168" y="361.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">pk_* on /v1/balances -&gt; 403</text>
+<text x="616" y="308.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">RFC 9457 ProblemDetails</text>
+<text x="616" y="326.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">application/problem+json</text>
+<text x="616" y="343.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">paymos.io/docs/errors/codes</text>
+<text x="616" y="361.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">status · code · field · errors[]</text>
+<text x="1070" y="317.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Failed / Cancelled Guarantee</text>
+<text x="1070" y="334.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">withdrawal.failed / cancelled</text>
+<text x="1070" y="352.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">100% of amount + fee returned</text>
+<text x="168" y="498.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Paid Invoice (inv_*)</text>
+<text x="168" y="516.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Status: paid or paid_over</text>
+<text x="168" y="533.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Payment key (pk_*) only</text>
+<text x="168" y="551.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Eligible for full / overpayment</text>
+<text x="616" y="507.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Create Invoice Refund (pk_*)</text>
+<text x="616" y="524.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">POST /v1/refunds</text>
+<text x="616" y="542.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">mode: full | overpayment</text>
+<text x="1070" y="507.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Server-Calculated Refund</text>
+<text x="1070" y="524.88" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">Returns to invoice first_sender</text>
+<text x="1070" y="542.38" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">wdr_* (type: refund) + webhook</text>
+<text x="392" y="126.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">rk_*</text>
+<text x="840" y="126.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">reserves hold</text>
+<text x="392" y="506.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">pk_*</text>
+<text x="840" y="506.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">server calc</text>
+<text x="700" y="239.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">400 / 403 / 409 / 429</text>
+<text x="682" y="429.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">400 / 409 / 429</text>
+<text x="1150" y="239.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">if failed / cancelled</text>
+<text x="1150" y="429.54" text-anchor="middle" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">if failed / cancelled</text>
+<text x="0" y="619.04" text-anchor="start" font-family="'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Withdrawal networks (11): TRC20, ERC20, BEP20, POLYGON, ARBITRUM, OPTIMISM, BASE, TON, AVAX, SOL, PLASMA (NEAR &amp; SUI deposit-only).</text>
+</g>
+</g>
+</svg>

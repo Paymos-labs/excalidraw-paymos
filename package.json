@@ -1,0 +1,53 @@
+{
+  "name": "@paymos/excalidraw-library",
+  "version": "1.0.0",
+  "description": "Official Paymos crypto payment architecture diagram library for Excalidraw (libraries.excalidraw.com).",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "author": {
+    "name": "Paymos Labs",
+    "email": "support@paymos.io",
+    "url": "https://paymos.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Paymos-labs/excalidraw-paymos.git"
+  },
+  "homepage": "https://paymos.io/docs/overview",
+  "bugs": {
+    "url": "https://github.com/Paymos-labs/excalidraw-paymos/issues"
+  },
+  "keywords": [
+    "excalidraw",
+    "excalidraw-library",
+    "architecture",
+    "diagrams",
+    "crypto-payments",
+    "stablecoins",
+    "webhooks",
+    "hmac-sha256",
+    "rfc-9457",
+    "paymos"
+  ],
+  "files": [
+    "paymos-payment-flows.excalidrawlib",
+    "preview.svg",
+    "preview.png",
+    "pr-metadata.json",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "generate:check": "node scripts/generate.mjs --check",
+    "render:preview": "node scripts/render-preview-png.mjs",
+    "test": "node --test tests/validate.test.mjs",
+    "check": "npm run generate:check && npm test"
+  }
+}
